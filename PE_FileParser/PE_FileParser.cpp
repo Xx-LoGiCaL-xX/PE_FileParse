@@ -118,12 +118,13 @@ int wmain(int argc, const PWCHAR argv[])
 		if (sectHeaders == NULL)
 			goto cleanup;
 
-		// Obtain Import Table Offset and 
-		// // set importDescriptor ...
+		// Obtain Import Table Offset and ...
 		importTblOffset = GetImportDirectoryOffset(ntHeaders, magic_bytes);
 
 		if (importTblOffset != NULL) {
 			nameFileOffset = RvaToOffset(sectHeaders, ntHeaders64->FileHeader.NumberOfSections, ntHeaders64->OptionalHeader.SizeOfHeaders, importTblOffset);
+
+			// set importDescriptor ...
 			importDescriptor = reinterpret_cast<PIMAGE_IMPORT_DESCRIPTOR>(
 				reinterpret_cast<PBYTE>(lpBaseAddress) + nameFileOffset
 				);
@@ -143,6 +144,8 @@ int wmain(int argc, const PWCHAR argv[])
 
 		if (importTblOffset != NULL) {
 			nameFileOffset = RvaToOffset(sectHeaders, ntHeaders32->FileHeader.NumberOfSections, ntHeaders32->OptionalHeader.SizeOfHeaders, importTblOffset);
+
+			// set importDescriptor.
 			importDescriptor = reinterpret_cast<PIMAGE_IMPORT_DESCRIPTOR>(
 				reinterpret_cast<PBYTE>(lpBaseAddress) + nameFileOffset
 				);
