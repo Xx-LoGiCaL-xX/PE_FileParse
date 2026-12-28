@@ -60,7 +60,7 @@ listed below are all headers that will be tested for existence and print output 
 <br />
 
 Once `PE_FileParser.exe` is run, the output will contain each PE file format section, it's fields, and the corresponding field data. 
-The resulting data was tested and confirmed accurate using the following file extensions for both x86 and x8-64 based architecture:
+The resulting data was tested and confirmed accurate using the following file extensions for both x86 and x86-64 based architectures:
 
 - .exe
 - .dll
