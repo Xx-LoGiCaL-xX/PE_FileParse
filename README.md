@@ -53,7 +53,7 @@ listed below are all headers that will be tested for existence and print output 
 - DOS Header
 - File Headers
 - Optional Header
-- Section Heaaders
+- Section Headers
 - Import Table
 
 
