@@ -45,7 +45,7 @@ Run:
 
 <br />
 
-Once the target file is selected, `PE_FileParser.exe` will output any headers that are identified. Every header listed below
+Once the target file is selected, `PE_FileParser.exe` will output all identified headers. Every header listed below
 isn't alway garunteed to display within the target file results. If the header has no data, it will not print. The headers
 listed below are all headers that will be tested for existence and print output data if there is related info:
 
