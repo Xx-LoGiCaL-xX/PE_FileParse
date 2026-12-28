@@ -5,7 +5,7 @@
 Name: PE_FileParser
 Version: 1.0.0-enterprise-edition
 
-Synopis: This is a Windows x86-64 (64-bit) based command-line tool named `PE_FileParser`... and let me tell you, this
+Synopis: This is a Windows x86-64 (64-bit) based command-line utility named `PE_FileParser`... and let me tell you, this
 utility lives up to its name. 100% truth right here ---> "I have never actually seen a PE file parser - parse both an x86 + 
 x86-64" binary file - quite like `PE_FileParser`. Given an absolute file path, the PE_FileParser.exe will determine if the PE is x86-64
 or x64 based architecture and parse accordingly.
